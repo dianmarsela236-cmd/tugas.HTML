@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Feedback Form</title>
+</head>
+<body>
+
+  <h1>My feedback form</h1>
+
+  <form action="#" method="post">
+
+    <p>Name: <input type="text" name="name"></p>
+    <p>Email: <input type="email" name="email"></p>
+    <p>Password: <input type="password" name="password"></p>
+
+    <p>Please check all the emotions that apply to you:</p>
+    <ul>
+      <li><label><input type="checkbox" name="emotion" value="angry"> Angry</label></li>
+      <li><label><input type="checkbox" name="emotion" value="sad"> Sad</label></li>
+      <li><label><input type="checkbox" name="emotion" value="happy"> Happy</label></li>
+      <li><label><input type="checkbox" name="emotion" value="ambivalent"> Ambivalent</label></li>
+    </ul>
+
+    <p>How satisfied were you with our service?</p>
+    <ul>
+      <li><label><input type="radio" name="satisfaction" value="very_satisfied"> Very satisfied</label></li>
+      <li><label><input type="radio" name="satisfaction" value="satisfied"> Satisfied</label></li>
+      <li><label><input type="radio" name="satisfaction" value="neutral"> Didn't care</label></li>
+      <li><label><input type="radio" name="satisfaction" value="dissatisfied"> Dissatisfied</label></li>
+      <li><label><input type="radio" name="satisfaction" value="very_dissatisfied"> Very dissatisfied</label></li>
+    </ul>
+
+    <p>Further comments:</p>
+    <textarea name="comments" rows="5" cols="40"></textarea>
+
+    <p>Bio photo: <input type="file" name="bio_photo"></p>
+
+    <p>Location visited:
+      <select name="location">
+        <option value="">Select location</option>
+        <option value="jakarta">Jakarta</option>
+        <option value="bandung">Bandung</option>
+        <option value="surabaya">Surabaya</option>
+      </select>
+    </p>
+
+    <p><input type="submit" value="Submit"></p>
+
+  </form>
+
+</body>
+</html>
