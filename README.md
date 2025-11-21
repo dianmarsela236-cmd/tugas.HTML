@@ -1,0 +1,1 @@
+# praktik5.php
